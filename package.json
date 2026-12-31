@@ -3,6 +3,7 @@
   "displayName": "Custom Postfix Completion",
   "description": "A extension to enable postfix completion for any language",
   "version": "1.0.6",
+  "license": "SEE LICENSE IN LICENSE",
   "publisher": "JoeyWang",
   "repository": {
     "type": "git",

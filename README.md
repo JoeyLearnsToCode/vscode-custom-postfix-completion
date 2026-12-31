@@ -160,6 +160,10 @@ Optimization suggestion trigger.
 
 This extension is greatly inspired by [Custom Postfix Templates](https://github.com/xylo/intellij-postfix-templates#custom-postfix-templates-for-intellij-idea), a plugin that enhances postfix completion functionality for JetBrains IDEs.
 
+## License
+
+Licensed under [MITNC-1.0](LICENSE) (MIT + NO CLAUDE License).
+
 # 中文
 
 ## 概述
@@ -316,3 +320,7 @@ This extension is greatly inspired by [Custom Postfix Templates](https://github.
 ## 鸣谢
 
 本拓展很大程度上受到 [Custom Postfix Templates](https://github.com/xylo/intellij-postfix-templates#custom-postfix-templates-for-intellij-idea) 的启发，它是一个为 JetBrains IDE 增强后缀补全功能的插件。
+
+## 许可
+
+本项目采用 [MITNC-1.0](LICENSE) 许可证（MIT + NO CLAUDE License）。
